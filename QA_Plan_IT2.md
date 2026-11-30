@@ -291,7 +291,7 @@ Precisión = comandos con intención y datos correctos ÷ comandos dichos. CP-PR
 | CP-REG-01 | Suite backend completa | Código de la rama principal | `./mvnw -q test` | 0 fallos (rf01 … rf62, tenant/, voz/) |
 | CP-REG-02 | Colecciones Postman | Servidor de desarrollo | Ejecutar `GELOX_RF46_RF53` y `GELOX_IT2` completas | Todas en verde |
 | CP-REG-03 | Flujos tocados por el multi-tenant | Cuentas de los 3 roles de Mágico Sabor | Login por rol, venta ventanilla y rural, alerta de stock bajo (trigger de V5), planilla y liquidación, cierre de caja, reportes y dashboard, pedido manual con Excel, entrada de mercancía, asistente de voz y landing | Igual que antes de la iteración; un cierre de caja por distribuidora y día |
-| CP-REG-04 | Reprueba de defectos corregidos | Defectos con estado «Corregido» | Repetir el caso original de cada defecto | Estado «Verificado» en `DEFECTOS_IT2.md` |
+| CP-REG-04 | Reprueba de defectos corregidos | Defectos con estado «Corregido» | Repetir el caso original de cada defecto | Estado «Verificado» en el acta de la sesión y en FP-15 §4.2 |
 
 ---
 
@@ -329,7 +329,7 @@ Precisión = comandos con intención y datos correctos ÷ comandos dichos. CP-PR
 |---------|----|---------------|-------|------------------------------------------|----------------------------|---------|
 | CP-28 | RF55 | | | | | |
 
-Registro de defectos (`DEFECTOS_IT2.md`, T144): DEF-NN, RF, caso, descripción, pasos, severidad, evidencia y estado.
+Registro de defectos (T144): en el acta de la sesión y en FP-15 §4.2, con RF, caso, descripción, pasos, severidad, evidencia y estado.
 
 ---
 
@@ -362,7 +362,7 @@ Registro de defectos (`DEFECTOS_IT2.md`, T144): DEF-NN, RF, caso, descripción, 
 | T141 Regresión y precisión de voz con LLM, aislamiento en voz | Jue 29/10/2026 | Israel Bulla Rey | Tabla comparativa LLM vs. clasificador |
 | T142 Sesión de aceptación con el cliente | Vie 30/10/2026 (ejecutada el 04/11/2026) | Jesús Gabriel Torres Daza | Resultados por caso, video |
 | T143 Acta de la sesión | Sáb 31/10/2026 | Angie Nikol Ortiz Amaya | Acta para firma |
-| T144 Reporte de defectos y corrección de críticos | Sáb 31/10/2026 | Daniela Garcia Peñaranda | `DEFECTOS_IT2.md` (hitos T149, T150) |
+| T144 Reporte de defectos y corrección de críticos | Sáb 31/10/2026 | Daniela Garcia Peñaranda | Defectos registrados en el acta y en FP-15 §4.2 (hitos T149, T150) |
 | T145 Regresión tras las correcciones | Mar 03/11/2026 | Daniela Garcia Peñaranda | Defectos verificados |
 | T146 Sección de Prueba del FP-15 | Mié 04/11/2026 | Jesús Gabriel Torres Daza | FP-15 §4.2 (hito T151) |
 | T147 Aprobación del reporte final | Mié 04/11/2026 | Zharick Nicole Hernandez Arevalo | Reporte aprobado (hito T148) |
