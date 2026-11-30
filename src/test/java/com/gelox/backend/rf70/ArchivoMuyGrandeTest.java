@@ -11,14 +11,14 @@ import java.util.Map;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * CP-57 / CP-70-06b — un archivo que pasa el límite por archivo (spring.servlet.multipart.max-file-size)
+ * CP-53 / CP-70-06b — un archivo que pasa el límite por archivo (spring.servlet.multipart.max-file-size)
  * se rechaza antes de revisar la cuota ALMACENAMIENTO_MB. Debe responder 400 con un mensaje claro,
  * no 500 por el manejador genérico.
  */
 class ArchivoMuyGrandeTest {
 
     @Test
-    @DisplayName("CP-57: archivo de más de 5 MB responde 400 ARCHIVO_MUY_GRANDE, no 500")
+    @DisplayName("CP-53:archivo de más de 5 MB responde 400 ARCHIVO_MUY_GRANDE, no 500")
     void archivoMuyGrandeEs400() {
         GlobalExceptionHandler handler = new GlobalExceptionHandler();
 
