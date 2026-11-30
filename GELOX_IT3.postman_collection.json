@@ -12,10 +12,10 @@
       "item": [
         {
           "name": "Cuotas del plan (RF70)",
-          "description": "Distribuidora B (subdominio {{subdominioB}}) con el plan «Plan Mini» de QA_Plan_Iteracion3.md §3.2 y CP-56/CP-57 (máx. 3 usuarios, 3 productos, 2 comerciantes, 5 MB, 2 llamadas IA/mes) y ya al límite de cada cuota. {{tokenGerenteB}} es el ID Token del Gerente de B. El gerente titular cuenta en la cuota de usuarios.\n\nPreparar el plan en Supabase:\n\nINSERT INTO plan_suscripcion (nombre, descripcion, max_usuarios, max_productos, max_comerciantes,\n                              max_almacenamiento_mb, max_llamadas_ia_mes)\nVALUES ('Plan Mini', 'Plan de pruebas con cuotas pequeñas', 3, 3, 2, 5, 2)\nON CONFLICT (nombre) DO NOTHING;\nUPDATE distribuidora SET plan_id = (SELECT id FROM plan_suscripcion WHERE nombre = 'Plan Mini')\n WHERE subdominio = 'prueba';",
+          "description": "Distribuidora B (subdominio {{subdominioB}}) con el plan «Plan Mini» de QA_Plan_Iteracion3.md §3.2 y CP-52/CP-53 (máx. 3 usuarios, 3 productos, 2 comerciantes, 5 MB, 2 llamadas IA/mes) y ya al límite de cada cuota. {{tokenGerenteB}} es el ID Token del Gerente de B. El gerente titular cuenta en la cuota de usuarios.\n\nPreparar el plan en Supabase:\n\nINSERT INTO plan_suscripcion (nombre, descripcion, max_usuarios, max_productos, max_comerciantes,\n                              max_almacenamiento_mb, max_llamadas_ia_mes)\nVALUES ('Plan Mini', 'Plan de pruebas con cuotas pequeñas', 3, 3, 2, 5, 2)\nON CONFLICT (nombre) DO NOTHING;\nUPDATE distribuidora SET plan_id = (SELECT id FROM plan_suscripcion WHERE nombre = 'Plan Mini')\n WHERE subdominio = 'prueba';",
           "item": [
             {
-              "name": "01 - POST usuario n.º 4 con plan de máx. 3 → 409 (CP-70-04 / CP-57)",
+              "name": "01 - POST usuario n.º 4 con plan de máx. 3 → 409 (CP-70-04 / CP-53)",
               "request": {
                 "method": "POST",
                 "header": [
@@ -66,7 +66,7 @@
               ]
             },
             {
-              "name": "02 - POST producto n.º 4 con plan de máx. 3 → 409 (CP-64-09 / CP-70-05 / CP-57)",
+              "name": "02 - POST producto n.º 4 con plan de máx. 3 → 409 (CP-64-09 / CP-70-05 / CP-53)",
               "request": {
                 "method": "POST",
                 "header": [
@@ -117,7 +117,7 @@
               ]
             },
             {
-              "name": "03 - POST comerciante n.º 3 con plan de máx. 2 → 409 (CP-70-10 / CP-57)",
+              "name": "03 - POST comerciante n.º 3 con plan de máx. 2 → 409 (CP-70-10 / CP-53)",
               "request": {
                 "method": "POST",
                 "header": [
@@ -220,7 +220,7 @@
               ]
             },
             {
-              "name": "05 - POST archivo que supera max_almacenamiento_mb → 409 (CP-70-06b / CP-57)",
+              "name": "05 - POST archivo que supera max_almacenamiento_mb → 409 (CP-70-06b / CP-53)",
               "request": {
                 "method": "POST",
                 "header": [

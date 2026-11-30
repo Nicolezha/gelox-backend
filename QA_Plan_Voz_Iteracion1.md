@@ -246,7 +246,7 @@ Precisión = comandos con intención y datos correctos ÷ comandos emitidos.
 | CP-REG-V1 | Suite backend | Rama principal | `./mvnw -q test` | 0 fallos |
 | CP-REG-V2 | Colección Postman | Servidor de desarrollo | Ejecutar `GELOX_RF46_RF53` completa | Todas en verde |
 | CP-REG-V3 | Módulos tocados fuera de voz | Cuentas por rol | Pedido manual con Excel, detalle de pedido, entrada de mercancía, Navbar y alertas, venta manual de ventanilla y rural, reportes y cierre de caja, login por rol | Igual que antes de la iteración |
-| CP-REG-V4 | Reprueba de defectos | Defectos corregidos en T65 | Repetir el caso original de cada defecto | Estado actualizado en `DEFECTOS_VOZ_Iteracion1.md` |
+| CP-REG-V4 | Reprueba de defectos | Defectos corregidos en T65 | Repetir el caso original de cada defecto | Estado actualizado en el acta de la sesión y en FP-15 §4.1 |
 
 ---
 
@@ -281,7 +281,7 @@ Precisión = comandos con intención y datos correctos ÷ comandos emitidos.
 |---------|----|-------------|-----------------------|------------------------------------------|----------------------------|---------|
 | CP-01 | RF46 | | | | | |
 
-Registro de defectos (`DEFECTOS_VOZ_Iteracion1.md`, T65): DEF-NN, RF, caso, descripción, pasos, severidad, evidencia y estado.
+Registro de defectos (T65): en el acta de la sesión y en FP-15 §4.1, con RF, caso, descripción, pasos, severidad, evidencia y estado.
 
 ---
 
@@ -311,7 +311,7 @@ Registro de defectos (`DEFECTOS_VOZ_Iteracion1.md`, T65): DEF-NN, RF, caso, desc
 | T62 Pruebas funcionales y de precisión | 26/09, 28/09 y 29/09/2026 | Daniela Garcia Peñaranda | Resultados, evidencia y tabla de precisión |
 | T63 Sesión de aceptación con el cliente | Mié 30/09/2026 (ejecutada el 10/10/2026) | Jesús Gabriel Torres Daza | Resultados por caso, video |
 | T64 Acta de la sesión | Jue 01/10/2026 | Jesús Gabriel Torres Daza | Acta para firma |
-| T65 Defectos y corrección de críticos | Vie 02/10 – Sáb 03/10/2026 | Daniela Garcia Peñaranda | `DEFECTOS_VOZ_Iteracion1.md` (hitos T70, T71) |
+| T65 Defectos y corrección de críticos | Vie 02/10 – Sáb 03/10/2026 | Daniela Garcia Peñaranda | Defectos registrados en el acta y en FP-15 §4.1 (hitos T70, T71) |
 | T66 Regresión tras las correcciones | Lun 05/10/2026 | Daniela Garcia Peñaranda | Regresión sin fallos |
 | T67 Sección de Prueba del FP-15 | Mar 06/10/2026 | Jesús Gabriel Torres Daza | FP-15 §4.1 |
 | T68 Aprobación del reporte final | Mar 06/10/2026 | Zharick Nicole Hernandez Arevalo | Reporte aprobado (hito T69) |

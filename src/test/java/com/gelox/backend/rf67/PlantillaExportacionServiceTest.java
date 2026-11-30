@@ -174,7 +174,7 @@ class PlantillaExportacionServiceTest {
     }
 
     @Test
-    @DisplayName("CP-48: dos columnas con el mismo orden responden 409 indicando el campo orden y no guardan")
+    @DisplayName("CP-47:dos columnas con el mismo orden responden 409 indicando el campo orden y no guardan")
     void ordenRepetidoEs409() {
         PlantillaRequest req = filas(List.of(
                 new ColumnaDTO(1, CampoPlantilla.CODIGO_PROVEEDOR, "Código", null),
@@ -192,14 +192,14 @@ class PlantillaExportacionServiceTest {
     }
 
     @Test
-    @DisplayName("CP-48: un orden menor que 1 responde 400")
+    @DisplayName("CP-47:un orden menor que 1 responde 400")
     void ordenMenorQueUnoEs400() {
         assertEstado(() -> service.guardar(proveedor.getId(), filas(List.of(
                 new ColumnaDTO(0, CampoPlantilla.CODIGO_PROVEEDOR, "Código", null)), null)), HttpStatus.BAD_REQUEST);
     }
 
     @Test
-    @DisplayName("CP-48: con orden en todas las columnas se guardan en ese orden, numeradas 1, 2, 3")
+    @DisplayName("CP-47:con orden en todas las columnas se guardan en ese orden, numeradas 1, 2, 3")
     void respetaElOrdenRecibido() {
         PlantillaDTO dto = service.guardar(proveedor.getId(), filas(List.of(
                 new ColumnaDTO(3, CampoPlantilla.CANTIDAD_CAJAS, "Cajas", null),
